@@ -1,0 +1,1 @@
+Essentially a duplicate of Window Scanner.net. Its predecessor to be exaxt.
